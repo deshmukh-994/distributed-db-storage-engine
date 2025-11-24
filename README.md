@@ -1,4 +1,4 @@
-# Distributed Database Storage Engine (Interview-Friendly Demo)
+# Distributed Database Storage Engine
 
 This is a **minimal log-structured key–value storage engine** written in Java.
 It is designed to be:
@@ -59,9 +59,8 @@ Compaction completed.
 Shutting down.
 ```
 
-## Talking About This Project in an Interview
+## Talking About This Project
 
-You can mention:
 
 - **Log-structured design**: writes are append-only, which is sequential I/O friendly.
 - **Indexing**: an in-memory hash map keeps track of where the latest value lives.
@@ -71,7 +70,7 @@ You can mention:
   - Reads are one disk seek + sequential read.
   - Compaction cost vs. disk usage.
 
-You can extend it with:
+ Extend it with:
 
 - Bloom filters per segment.
 - Separate index files.
